@@ -1,0 +1,6 @@
+{
+  "name": "Live Apology",
+  "description": "A real-time sanctuary for heartfelt apologies, forgiveness, unsent letters, empathy, and sincere amends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-serif-literary {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 162, 158, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 162, 158, 0.6);
+}
+
+/* Paper noise effect */
+.paper-pattern {
+  background-color: #fcfbf9;
+  background-image: radial-gradient(rgba(120, 113, 108, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark-paper-pattern {
+  background-color: #121110;
+  background-image: radial-gradient(rgba(214, 211, 209, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.08);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+@keyframes candleFlicker {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.9; }
+  25% { transform: scale(1.05, 0.95) rotate(-1deg); opacity: 1; }
+  50% { transform: scale(0.95, 1.05) rotate(1deg); opacity: 0.85; }
+  75% { transform: scale(1.02, 0.98) rotate(0.5deg); opacity: 0.95; }
+}
+
+.candle-flame {
+  animation: candleFlicker 1.8s infinite ease-in-out;
+  transform-origin: bottom center;
+}
+
+/* Purple & Pink Romantic Sanctuary Theme */
+.purple-pink-pattern {
+  background-color: #2b0b3d;
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(236, 72, 153, 0.25) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(168, 85, 247, 0.25) 0%, transparent 50%),
+    radial-gradient(rgba(244, 114, 182, 0.12) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+.purple-pink-pattern-light {
+  background-color: #fdf2f8;
+  background-image: 
+    radial-gradient(circle at 15% 25%, rgba(244, 114, 182, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 85% 75%, rgba(192, 132, 252, 0.3) 0%, transparent 50%),
+    radial-gradient(rgba(219, 39, 119, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+@keyframes cryingFall {
+  0% {
+    transform: translateY(-20px) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(180px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.animate-crying-fall {
+  animation: cryingFall 2s ease-in forwards;
+}
+
+@keyframes laughBounce {
+  0%, 100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-14px) scale(1.15) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(0) scale(0.95) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-8px) scale(1.08) rotate(6deg);
+  }
+}
+
+.animate-laugh-bounce {
+  animation: laughBounce 1.2s ease-in-out infinite;
+}
+
+@keyframes heartPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+.animate-heart-pulse {
+  animation: heartPulse 1.5s ease-in-out infinite;
+}
+
